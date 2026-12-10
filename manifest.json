@@ -1,0 +1,19 @@
+{
+  "name": "Venom Taksi",
+  "short_name": "Venom Taksi",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "description": "Venom Taksi transfer ve sürücü başvuru uygulaması.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
